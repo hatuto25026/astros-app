@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "source": "TheSportsDB",
   "players": [
     {
@@ -38,13 +38,6 @@
       "group": "外野手"
     },
     {
-      "id": "34185501",
-      "name": "Bryan Abreu",
-      "number": 52,
-      "position": "Pitcher",
-      "group": "投手"
-    },
-    {
       "id": "34420413",
       "name": "Bryan King",
       "number": 74,
@@ -71,6 +64,13 @@
       "number": 8,
       "position": "First Base",
       "group": "内野手"
+    },
+    {
+      "id": "34440002",
+      "name": "Collin Price",
+      "number": 37,
+      "position": "Catcher",
+      "group": "捕手"
     }
   ]
 }
